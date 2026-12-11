@@ -1,31 +1,28 @@
-# synthese-film
+# La rediffusion
 
-# Titre du film ou de la série
+Phrase choc : Les Musicaux sont un groupe indépendant de jeunes musiciens (15 à 17 ans) du Québec qui revisite des classiques québécois — comme Les Cowboys Fringants, Vilain Pingouin et Bob Bissonnette — en plus de jouer ses propres compositions.
 
-Phrase choc : ...
-
-- Type de projet : film ou série (prise de vue réelle ou animation)
-- Auteur : ...
+- Type de projet : film (prises réelles)
+- Auteur : Les Musicaux
 
 ## 1. L'analyse des besoins
 
 ### Le public cible
 
-Nommer le public cible (ex. : les adolescents de 13 à 17 ans qui regardent des vidéos courtes sur leur téléphone) : ...
+Nommer le public cible : Tous âges
 
-Ce qui est important pour ce public : ...
-
+Ce qui est important pour ce public : revivre l'expérience manqué
 ### La concurrence
 
 | Œuvre comparable | Ses forces | Ses faiblesses | Ce qui nous distingue |
 |---|---|---|---|
-| ... | ... | ... | ... |
-| ... | ... | ... | ... |
+| Les Cowboys Fringants| 2e dans le top 10 | ... | ... |
+| Harmonium | 3e dans le top 10 | mauvaise qualité des rediffusion en vidéo | ... |
 
 ## 2. Le concept
 
-- Une phrase (logline : un personnage, un objectif, un obstacle) : ...
-- Format (long métrage, série de ... épisodes de ... minutes, capsules) : ...
+- Une phrase : Si vous n'étiez pas au dernier show pas de problème.
+- Format : Long métrage et capsules de musiques durant les repetitions.
 - Ton (léger, sérieux, humoristique) et but (divertir, informer, émouvoir, convaincre) : ...
 
 ### Les éléments importants appliqués au projet
